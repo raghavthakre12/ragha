@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shreeya, My Forever ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: black;
+            font-family: 'Georgia', serif;
+            color: white;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, #33001b, #000000);
+            z-index: -1;
+        }
+
+        .container {
+            padding: 60px 20px;
+            position: relative;
+            top: 10%;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-size: 60px;
+            font-weight: bold;
+            color: #ff4d6d;
+            text-shadow: 0 0 15px #ff1e56, 0 0 30px #ff1e56;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ff1e56; }
+            to { text-shadow: 0 0 40px #ff4d6d; }
+        }
+
+        p {
+            max-width: 750px;
+            margin: 20px auto;
+            font-size: 22px;
+            line-height: 1.8;
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 20px;
+            border-radius: 40px;
+            border: none;
+            background: #ff1e56;
+            color: white;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            background: white;
+            color: #ff1e56;
+        }
+
+        #hidden {
+            display: none;
+            font-size: 24px;
+            margin-top: 40px;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -10px;
+            color: #ff4d6d;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(-100vh); opacity: 0; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+    <h1>To The Girl Who Owns My Heart</h1>
+    <div class="name">Shreeya ❤️</div>
+
+    <p>
+        Before you… my world was normal.  
+        After you… my world had meaning.
+    </p>
+
+    <p>
+        You are not just someone I love.  
+        You are the reason my heart beats differently.  
+        The reason my prayers changed.  
+        The reason I believe in forever.
+    </p>
+
+    <p>
+        If destiny asked me to choose again,  
+        in every lifetime… in every universe…  
+        I would still search for you.
+    </p>
+
+    <button onclick="reveal()">Open My Heart 💌</button>
+
+    <div id="hidden">
+        Shreeya…  
+
+        I don’t want temporary.  
+        I don’t want almost.  
+        I don’t want something that fades.  
+
+        I want you.  
+        On your worst days.  
+        On your best days.  
+        In your silence.  
+        In your chaos.  
+
+        I choose you when it's easy.  
+        I choose you when it's hard.  
+
+        And I will keep choosing you.  
+
+        Forever isn’t enough with you. ❤️  
+
+        <br><br>
+        — Yours, Raghav
+    </div>
+
+</div>
+
+<script>
+    function reveal() {
+        document.getElementById("hidden").style.display = "block";
+    }
+
+    setInterval(function() {
+        var heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(function() {
+            heart.remove();
+        }, 6000);
+    }, 400);
+</script>
+
+</body>
+</html>
